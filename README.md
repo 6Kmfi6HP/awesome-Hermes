@@ -434,6 +434,7 @@ If you are new to Hermes, this order works well:
 - [Hermes LINE Bridge](https://github.com/hfujikawa77/hermes-line-bridge) — standalone LINE ↔ Hermes Agent bridge via an OpenAI-compatible API server, enabling LINE messaging as a native Hermes channel.
 - [Zo-Hermes Bridge](https://github.com/JacKALaing/zo-hermes) — Hermes Agent bridge for Zo Computer, providing a Zo-compatible FastAPI server and setup skill for the Zo ecosystem.
 - [Cursor SDK for Hermes](https://github.com/AureliusIvan/cursor-sdk-for-hermes) — use Cursor Composer as a model provider in Hermes via a local OpenAI-compatible proxy over cursor-sdk, with a declarative Hermes plugin.
+- [Revenue Scout MCP](https://revenuescout.ai/product/agents) - Connect Hermes over authenticated HTTP to review saved sales leads and the public posts behind them.
 
 ## Research, Multi-Agent, and Domain Projects
 
