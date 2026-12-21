@@ -190,6 +190,7 @@ If you are new to Hermes, this order works well:
 - [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) — large security-oriented skill library.
 - [chainlink-agent-skills](https://github.com/smartcontractkit/chainlink-agent-skills) — agent skills around Chainlink workflows.
 - [black-forest-labs/skills](https://github.com/black-forest-labs/skills) — skills around FLUX and image workflows.
+- [Seedream Image](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image) — An Agent Skill for extracting positioned transparent layers from a reference image through a metered AI API.
 - [pydantic-ai-skills](https://github.com/DougTrajano/pydantic-ai-skills) — typed, structured skill workflows.
 - [litprog-skill](https://github.com/tlehman/litprog-skill) — literate-programming-oriented skill workflow.
 - [awesome-hermes-skills](https://github.com/ChuckSRQ/awesome-hermes-skills) — curated, install-ready Hermes skill pack covering research, artifact previews, self-improvement benchmarks, and GitHub workflows.
