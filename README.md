@@ -177,6 +177,7 @@ If you are new to Hermes, this order works well:
 
 ## Skills, Plugins, and Extensions
 
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
 ### Skills and skill ecosystems
 
 - [Bundled Skills Catalog](https://hermes-agent.nousresearch.com/docs/reference/skills-catalog)
